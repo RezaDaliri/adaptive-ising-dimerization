@@ -160,4 +160,3 @@ python3 run.py --figures
 
 - All stochastic initializations use explicit `numpy.random.default_rng` seeds (`202601` in `exp01`, `202603` in `exp03`, `202604` in `exp04`, `4242`/`7`/`12345`/`20261226` in `exp05`, `314` in `exp06`, and `42`/`7`/`99` in `tests/test_theory.py`).
 - Running `python3 run.py --exp <id>` updates only the corresponding section and `last_run_meta` inside `outputs/summary.json`, preserving previously stored experiment entries.
-```
