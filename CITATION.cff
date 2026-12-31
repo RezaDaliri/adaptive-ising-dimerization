@@ -1,9 +1,9 @@
 cff-version: 1.1.0
 message: "If you use this software, please cite it as below."
 authors:
-- family-names: Daliri
-given-names: Reza
+- family-names: "Daliri"
+given-names: "Reza"
 orcid: https://orcid.org/0009-0007-3963-4210
-title:
-version: adaptive-ising-dimerization
+title: "adaptive-ising-dimerization"
+version: 1.0.0
 date-released: 2026-12-31
