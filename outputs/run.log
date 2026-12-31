@@ -1,0 +1,159 @@
+=== RUN start | tests=True | quick=False | exps=[1, 2, 3, 4] | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3 ===
+[tests] Running pytest...
+...........                                                              [100%]
+11 passed in 2.80s
+[tests] exit_code=0
+[exp01] Atlas KKT (2<=N<=7) & N<=6 census...
+  total=995 sum_MM=17702 pm=101 | rescued=92833 (mism=0) | eternal=17702 (mism=0) | nx=True pairs=278 (0.24s) | elapsed=2249.86s
+  census[trap]: conv_min=1.000, mean_MM=1.000, pure_MM=142/142, has_nonMM=0, nonMM_<L>=0.00
+  census[rescued]: conv_min=0.861, mean_MM=0.271, pure_MM=6/142, has_nonMM=136, nonMM_<L>=2.92
+[exp02] Exact thresholds, period-2, Theorem A, kappa-crossing...
+  mu_mm=0.178370 mu_P=0.178646 mu_br=0.676390 | kap_cross(c=2)=0.795069 | mu_P(k=0)=0.133810 mu_P(k=1)=0.189855 | det_err=9.02e-17 | C_PF_rel=6.06e-07 | ThmA_min_gap=0.220137 | fold=False stable_p2=False | 1.59s
+[exp03] C_500 hysteresis, P_N FSS, mu=0.20 breakdown & mu=0.10 threshold audit...
+  FSS P_500 mu=0.15: conv=1.000 MM=0.000 PM=0.000 p_cut=0.4452+/-0.0029 <L>=2.25 Smax/N=0.0100
+  FSS P_500 mu=0.20: conv=1.000 MM=0.333 PM=0.333 p_cut=0.4436+/-0.0054 <L>=2.27 Smax/N=0.0107
+  FSS P_500 mu=0.25: conv=1.000 MM=0.000 PM=0.000 p_cut=0.1609+/-0.0203 <L>=170.89 Smax/N=0.4039
+  FSS P_500 mu=0.35: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0480+/-0.0084 <L>=221.02 Smax/N=0.5783
+  FSS P_500 mu=0.45: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0077+/-0.0017 <L>=352.10 Smax/N=0.8142
+  FSS P_2000 mu=0.15: conv=1.000 MM=0.000 PM=0.000 p_cut=0.4460+/-0.0043 <L>=2.25 Smax/N=0.0025
+  FSS P_2000 mu=0.20: conv=0.667 MM=0.000 PM=0.000 p_cut=0.4234+/-0.0042 <L>=2.36 Smax/N=0.0035
+  FSS P_2000 mu=0.25: conv=1.000 MM=0.000 PM=0.000 p_cut=0.1590+/-0.0324 <L>=670.73 Smax/N=0.3539
+  FSS P_2000 mu=0.35: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0507+/-0.0141 <L>=723.18 Smax/N=0.4275
+  FSS P_2000 mu=0.45: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0094+/-0.0029 <L>=1345.34 Smax/N=0.7126
+  FSS P_8000 mu=0.15: conv=1.000 MM=0.000 PM=0.000 p_cut=0.4439+/-0.0063 <L>=2.26 Smax/N=0.0006
+  FSS P_8000 mu=0.20: conv=0.667 MM=0.000 PM=0.000 p_cut=0.4178+/-0.0047 <L>=2.40 Smax/N=0.0009
+  FSS P_8000 mu=0.25: conv=1.000 MM=0.000 PM=0.000 p_cut=0.1611+/-0.0466 <L>=2670.51 Smax/N=0.3395
+  FSS P_8000 mu=0.35: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0495+/-0.0198 <L>=2721.42 Smax/N=0.3830
+  FSS P_8000 mu=0.45: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0088+/-0.0038 <L>=5345.87 Smax/N=0.6862
+  mu=0.20 breakdown (500): {'Uniform': {'n_total': 20, 'n_conv': 20, 'mm_frac': 0.0, 'pm_frac': 0.0, 'p_cut': 0.4255511022044088, 'mean_L_active': 2.3450133444757237, 'S_max_frac': 0.014000000000000002}, 'Log-unif': {'n_total': 20, 'n_conv': 20, 'mm_frac': 0.0, 'pm_frac': 0.0, 'p_cut': 0.40631262525050094, 'mean_L_active': 2.457014910909729, 'S_max_frac': 0.014000000000000002}, 'Near-homog': {'n_total': 20, 'n_conv': 20, 'mm_frac': 1.0, 'pm_frac': 1.0, 'p_cut': 0.49899799599198386, 'mean_L_active': 2.0, 'S_max_frac': 0.004000000000000001}}
+  sens mu=0.10 alp_0.4: conv=1.000 agree=1.000 mid_band_edges=0
+  sens mu=0.10 alp_0.6: conv=1.000 agree=1.000 mid_band_edges=0
+  sens mu=0.10 alp_0.9: conv=1.000 agree=1.000 mid_band_edges=0
+  sens mu=0.10 alp_1.2: conv=1.000 agree=1.000 mid_band_edges=0
+  elapsed=887.12s
+[exp04] Theorem B greedy selection, clean Flory RSA, length scaling...
+  lambda0 trap=2.6026, resc=0.0495
+  greedy[P30_trap] (sig, match, conv): [(0.5, 0.19, 1.0), (1.0, 0.3, 1.0), (2.0, 0.59, 1.0), (5.0, 0.86, 1.0), (10.0, 0.97, 1.0), (20.0, 1.0, 1.0), (50.0, 1.0, 1.0)]
+  greedy[P30_rescued] (sig, match, conv): [(1.0, 0.01, 0.99), (5.0, 0.031, 0.98), (10.0, 0.143, 0.98), (25.0, 0.595, 0.79), (50.0, 0.733, 0.86), (100.0, 0.888, 0.89), (250.0, 0.936, 0.94)]
+  greedy[K4_trap] (sig, match, conv): [(1.0, 0.79, 1.0), (5.0, 0.99, 1.0), (10.0, 1.0, 1.0), (25.0, 0.99, 1.0), (50.0, 1.0, 1.0)]
+  greedy[C6_rescued] (sig, match, conv): [(1.0, 0.6, 1.0), (10.0, 0.76, 1.0), (50.0, 0.978, 0.89), (150.0, 1.0, 0.98), (250.0, 1.0, 0.95)]
+  RSA[P_200] (sig, u_conv, u_all, conv): [(0.01, 0.0737, 0.0737, 1.0), (0.1, 0.0892, 0.0892, 1.0), (0.3, 0.1012, 0.1012, 1.0), (1.0, 0.1193, 0.1193, 1.0), (2.0, 0.1335, 0.1335, 1.0), (5.0, 0.1323, 0.1323, 1.0), (10.0, 0.1347, 0.1347, 1.0), (20.0, 0.1342, 0.1342, 1.0), (40.0, 0.1372, 0.1372, 1.0)]
+  RSA[P_500] (sig, u_conv, u_all, conv): [(0.01, 0.0703, 0.0703, 1.0), (0.1, 0.0889, 0.0889, 1.0), (0.3, 0.0979, 0.0979, 1.0), (1.0, 0.1232, 0.1232, 1.0), (2.0, 0.1326, 0.1326, 1.0), (5.0, 0.1334, 0.1334, 1.0), (10.0, 0.1362, 0.1362, 1.0), (20.0, 0.1339, 0.1339, 1.0), (40.0, 0.1367, 0.1367, 1.0)]
+  RSA[P_1000] (sig, u_conv, u_all, conv): [(0.01, 0.0751, 0.0751, 1.0), (0.1, 0.0879, 0.0879, 1.0), (0.3, 0.1017, 0.1016, 0.983), (1.0, 0.1251, 0.1251, 1.0), (2.0, 0.134, 0.134, 1.0), (5.0, 0.1345, 0.1345, 1.0), (10.0, 0.1369, 0.1369, 1.0), (20.0, 0.1367, 0.1363, 0.917), (40.0, 0.135, 0.1348, 0.967)]
+  scale_sig1[trap] (N, mm, conv): [(10, 1.0, 1.0), (20, 1.0, 1.0), (50, 1.0, 1.0), (100, 1.0, 1.0), (200, 1.0, 1.0)]
+  scale_sig1[rescued] (N, mm, conv): [(10, 1.0, 1.0), (20, 0.583, 1.0), (50, 0.1, 1.0), (100, 0.017, 1.0), (200, 0.0, 1.0)]
+  elapsed=2609.69s
+=== RUN done in 5752.11s ===
+=== RUN start | tests=False | quick=False | exps=[3] | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3 ===
+[exp03] C_500 hysteresis, P_N FSS, mu=0.20 breakdown & mu=0.10 threshold audit...
+  hysteresis switches (C_500): {'up_from_pm': {'last_pm_mu': 0.675, 'first_unif_mu': 0.6875000000000001}, 'down_alt': {'last_unif_mu': 0.175, 'first_dimer_mu': 0.1625, 'first_dimer_pcut': 0.5}, 'down_rnd': {'last_unif_mu': 0.175, 'first_dimer_mu': 0.1625, 'first_dimer_pcut': 0.488}}
+  FSS P_500 mu=0.15: conv=1.000 MM=0.000 PM=0.000 p_cut=0.4452+/-0.0029 <L>=2.25 Smax/N=0.0100
+    [Uniform   ] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4326 <L>=2.31 Smax/N=0.0100
+    [Log-unif  ] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4284 <L>=2.33 Smax/N=0.0100
+    [Near-homog] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4745 <L>=2.10 Smax/N=0.0100
+  FSS P_500 mu=0.20: conv=1.000 MM=0.333 PM=0.333 p_cut=0.4436+/-0.0054 <L>=2.27 Smax/N=0.0107
+    [Uniform   ] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4256 <L>=2.35 Smax/N=0.0140
+    [Log-unif  ] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4063 <L>=2.46 Smax/N=0.0140
+    [Near-homog] conv=20/20 zero_cut=0 MM=1.000 PM=1.000 p_cut=0.4990 <L>=2.00 Smax/N=0.0040
+  FSS P_500 mu=0.25: conv=1.000 MM=0.000 PM=0.000 p_cut=0.1609+/-0.0203 <L>=170.89 Smax/N=0.4039
+    [Uniform   ] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.1141 <L>=9.97 Smax/N=0.1756
+    [Log-unif  ] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.3686 <L>=2.71 Smax/N=0.0361
+    [Near-homog] conv=20/20 zero_cut=20 MM=0.000 PM=0.000 p_cut=0.0000 <L>=500.00 Smax/N=1.0000
+  FSS P_500 mu=0.35: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0480+/-0.0084 <L>=221.02 Smax/N=0.5783
+    [Uniform   ] conv=20/20 zero_cut=1 MM=0.000 PM=0.000 p_cut=0.0065 <L>=155.69 Smax/N=0.6527
+    [Log-unif  ] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.1376 <L>=7.36 Smax/N=0.0821
+    [Near-homog] conv=20/20 zero_cut=20 MM=0.000 PM=0.000 p_cut=0.0000 <L>=500.00 Smax/N=1.0000
+  FSS P_500 mu=0.45: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0077+/-0.0017 <L>=352.10 Smax/N=0.8142
+    [Uniform   ] conv=20/20 zero_cut=20 MM=0.000 PM=0.000 p_cut=0.0000 <L>=500.00 Smax/N=1.0000
+    [Log-unif  ] conv=20/20 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.0230 <L>=56.30 Smax/N=0.4425
+    [Near-homog] conv=20/20 zero_cut=20 MM=0.000 PM=0.000 p_cut=0.0000 <L>=500.00 Smax/N=1.0000
+  FSS P_2000 mu=0.15: conv=1.000 MM=0.000 PM=0.000 p_cut=0.4460+/-0.0043 <L>=2.25 Smax/N=0.0025
+    [Uniform   ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4355 <L>=2.29 Smax/N=0.0025
+    [Log-unif  ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4284 <L>=2.33 Smax/N=0.0025
+    [Near-homog] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4739 <L>=2.11 Smax/N=0.0025
+  FSS P_2000 mu=0.20: conv=0.667 MM=0.000 PM=0.000 p_cut=0.4234+/-0.0042 <L>=2.36 Smax/N=0.0035
+    [Uniform   ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4370 <L>=2.29 Smax/N=0.0035
+    [Log-unif  ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4099 <L>=2.44 Smax/N=0.0035
+    [Near-homog] conv=0/8
+  FSS P_2000 mu=0.25: conv=1.000 MM=0.000 PM=0.000 p_cut=0.1590+/-0.0324 <L>=670.73 Smax/N=0.3539
+    [Uniform   ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.1076 <L>=9.50 Smax/N=0.0488
+    [Log-unif  ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.3695 <L>=2.71 Smax/N=0.0128
+    [Near-homog] conv=8/8 zero_cut=8 MM=0.000 PM=0.000 p_cut=0.0000 <L>=2000.00 Smax/N=1.0000
+  FSS P_2000 mu=0.35: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0507+/-0.0141 <L>=723.18 Smax/N=0.4275
+    [Uniform   ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.0062 <L>=162.70 Smax/N=0.2576
+    [Log-unif  ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.1458 <L>=6.85 Smax/N=0.0249
+    [Near-homog] conv=8/8 zero_cut=8 MM=0.000 PM=0.000 p_cut=0.0000 <L>=2000.00 Smax/N=1.0000
+  FSS P_2000 mu=0.45: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0094+/-0.0029 <L>=1345.34 Smax/N=0.7126
+    [Uniform   ] conv=8/8 zero_cut=8 MM=0.000 PM=0.000 p_cut=0.0000 <L>=2000.00 Smax/N=1.0000
+    [Log-unif  ] conv=8/8 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.0283 <L>=36.03 Smax/N=0.1378
+    [Near-homog] conv=8/8 zero_cut=8 MM=0.000 PM=0.000 p_cut=0.0000 <L>=2000.00 Smax/N=1.0000
+  FSS P_8000 mu=0.15: conv=1.000 MM=0.000 PM=0.000 p_cut=0.4439+/-0.0063 <L>=2.26 Smax/N=0.0006
+    [Uniform   ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4322 <L>=2.31 Smax/N=0.0006
+    [Log-unif  ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4265 <L>=2.35 Smax/N=0.0006
+    [Near-homog] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4729 <L>=2.11 Smax/N=0.0006
+  FSS P_8000 mu=0.20: conv=0.667 MM=0.000 PM=0.000 p_cut=0.4178+/-0.0047 <L>=2.40 Smax/N=0.0009
+    [Uniform   ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4302 <L>=2.32 Smax/N=0.0009
+    [Log-unif  ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.4054 <L>=2.47 Smax/N=0.0009
+    [Near-homog] conv=0/4
+  FSS P_8000 mu=0.25: conv=1.000 MM=0.000 PM=0.000 p_cut=0.1611+/-0.0466 <L>=2670.51 Smax/N=0.3395
+    [Uniform   ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.1134 <L>=8.81 Smax/N=0.0151
+    [Log-unif  ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.3697 <L>=2.70 Smax/N=0.0034
+    [Near-homog] conv=4/4 zero_cut=4 MM=0.000 PM=0.000 p_cut=0.0000 <L>=8000.00 Smax/N=1.0000
+  FSS P_8000 mu=0.35: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0495+/-0.0198 <L>=2721.42 Smax/N=0.3830
+    [Uniform   ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.0065 <L>=157.22 Smax/N=0.1414
+    [Log-unif  ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.1420 <L>=7.04 Smax/N=0.0075
+    [Near-homog] conv=4/4 zero_cut=4 MM=0.000 PM=0.000 p_cut=0.0000 <L>=8000.00 Smax/N=1.0000
+  FSS P_8000 mu=0.45: conv=1.000 MM=0.000 PM=0.000 p_cut=0.0088+/-0.0038 <L>=5345.87 Smax/N=0.6862
+    [Uniform   ] conv=4/4 zero_cut=4 MM=0.000 PM=0.000 p_cut=0.0000 <L>=8000.00 Smax/N=1.0000
+    [Log-unif  ] conv=4/4 zero_cut=0 MM=0.000 PM=0.000 p_cut=0.0265 <L>=37.60 Smax/N=0.0585
+    [Near-homog] conv=4/4 zero_cut=4 MM=0.000 PM=0.000 p_cut=0.0000 <L>=8000.00 Smax/N=1.0000
+  sens mu=0.10 alp_0.4: conv=1.000 agree=1.000 mid_band_edges=0
+  sens mu=0.10 alp_0.6: conv=1.000 agree=1.000 mid_band_edges=0
+  sens mu=0.10 alp_0.9: conv=1.000 agree=1.000 mid_band_edges=0
+  sens mu=0.10 alp_1.2: conv=1.000 agree=1.000 mid_band_edges=0
+  elapsed=955.23s
+=== RUN done in 955.24s ===
+=== RUN start | tests=True | quick=False | exps=[] | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3 ===
+[tests] Running pytest...
+.............                                                            [100%]
+13 passed in 2.55s
+[tests] exit_code=0
+=== RUN start | tests=False | quick=False | exps=[5, 6] | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3 ===
+[exp05] Boundary fronts (mu=0.20), bistable threshold audit, Fig. 4(c) scaling...
+  elapsed=443.56s
+[exp06] Exact verification of M1-M10 (shielding, two-leaf, triangle, SFT, k=0 Maxwell)...
+=== RUN start | tests=False | quick=False | exps=[5, 6] | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3 ===
+[exp05] Boundary fronts (mu=0.20), bistable threshold audit, Fig. 4(c) scaling...
+  elapsed=672.36s
+[exp06] Exact verification of M1-M10 (shielding, two-leaf, triangle, SFT, k=0 Maxwell)...
+  M3: x_tri=0.993552 mu_tri=0.869285 basin_ok=True | M9: mu_M(1,1,0,2)=0.24183112 coex_max=0.528203 delta_at_M=0.00e+00 | elapsed=2.89s
+=== RUN start [2026-12-28T14:30:10Z] | tests=True | quick=False | exps=[] | figures=False | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3 ===
+[tests] Running pytest -v...
+  ============================= test session starts ==============================
+  platform linux -- Python 3.13.5, pytest-8.3.5, pluggy-1.5.0 -- /usr/bin/python3
+  cachedir: .pytest_cache
+  rootdir: /home/Reza-Daliri/All New 1.1
+  plugins: typeguard-4.4.2, anyio-4.8.0
+  collecting ... collected 13 items
+  
+  tests/test_theory.py::test_validation_rejects_non_simple_graphs PASSED   [  7%]
+  tests/test_theory.py::test_exact_2N_matches_forest_and_path PASSED       [ 15%]
+  tests/test_theory.py::test_exact_cycle_matches_2N_and_path_limit PASSED  [ 23%]
+  tests/test_theory.py::test_charge_gap_and_edge_cases PASSED              [ 30%]
+  tests/test_theory.py::test_thresholds_melting_and_chain_theory PASSED    [ 38%]
+  tests/test_theory.py::test_sonnet_lemma_and_theorem_A_bistability PASSED [ 46%]
+  tests/test_theory.py::test_period2_determinant_identity_and_pitchfork PASSED [ 53%]
+  tests/test_theory.py::test_padovan_recurrence_and_asymptotics PASSED     [ 61%]
+  tests/test_theory.py::test_unclamped_log_ode_and_theorem_B_greedy PASSED [ 69%]
+  tests/test_theory.py::test_path_lyapunov_descent_and_cluster_stats PASSED [ 76%]
+  tests/test_theory.py::test_chain_upper_branch_lambda0_and_c6_matchings PASSED [ 84%]
+  tests/test_theory.py::test_triangle_wedge_and_thermal_scaling PASSED     [ 92%]
+  tests/test_theory.py::test_subshift_parry_and_k0_maxwell PASSED          [100%]
+  
+  ============================== 13 passed in 3.12s ==============================
+[tests] exit_code=0
+=== RUN done in 4.37s ===
+=== RUN start [2026-12-28T14:41:32Z] | tests=False | quick=False | exps=[] | figures=True | Python 3.13.5 | NumPy 2.2.4 | SciPy 1.15.3 ===
+[figures] Generating Figures 1-4...
+  saved Figures 1-4 in outputs/figures
+=== RUN done in 11.27s ===
